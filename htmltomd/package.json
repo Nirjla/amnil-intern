@@ -17,5 +17,10 @@
     "nodemon": "^3.1.14",
     "turndown": "^7.2.5"
   },
-  "type": "module"
+  "type": "module",
+  "pnpm": {
+    "overrides": {
+      "nodemon>minimatch": "^11.0.18"
+    }
+  }
 }

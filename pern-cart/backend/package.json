@@ -48,5 +48,10 @@
     "nodemon": "^3.1.14",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "nodemon>minimatch": "^11.0.18"
+    }
   }
 }
